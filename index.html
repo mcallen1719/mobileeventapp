@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>🎉 My Event App</header>
+
+<div class="container">
+  <!-- Search -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search events...">
+    <button onclick="searchEvents()">Search</button>
+  </div>
+
+  <!-- Event List -->
+  <div class="event-list" id="eventList"></div>
+
+  <!-- Add Event Form -->
+  <div class="add-event">
+    <h3>Add New Event</h3>
+    <input type="text" id="eventName" placeholder="Event Name">
+    <input type="date" id="eventDate">
+    <input type="text" id="eventLocation" placeholder="Location">
+    <select id="eventCategory">
+      <option value="Music">Music</option>
+      <option value="Tech">Tech</option>
+      <option value="Sports">Sports</option>
+      <option value="Food">Food</option>
+    </select>
+    <button onclick="addEvent()">Add Event</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
